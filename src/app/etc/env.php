@@ -8,7 +8,7 @@ return [
     ],
     'cache' => [
         'graphql' => [
-            'id_salt' => 'm16sgjaFaCeuaJ5nI6GkjmiHGepbSu8M'
+            'id_salt' => 'm2frRBlGWiSBHUxyHTgUKpnUJ3DvHYXO'
         ],
         'frontend' => [
             'default' => [
@@ -27,7 +27,7 @@ return [
         'consumers_wait_for_messages' => 1
     ],
     'crypt' => [
-        'key' => 'base64mbzojMvOlpBQ4Xk96I9DtFl2DGOvlx9AU1+uClfjl8M='
+        'key' => 'base64ClvGwaX8sOXjVnGak/fgTHfACBu7g9PX45Wi1VB3D1U='
     ],
     'db' => [
         'table_prefix' => '',
@@ -80,8 +80,11 @@ return [
         'config_webservice' => 1,
         'translate' => 1
     ],
+    'downloadable_domains' => [
+        'm2demo.fr'
+    ],
     'install' => [
-        'date' => 'Wed, 09 Jul 2025 14:27:08 +0000'
+        'date' => 'Wed, 13 Aug 2025 08:19:44 +0000'
     ],
     'system' => [
         'default' => [

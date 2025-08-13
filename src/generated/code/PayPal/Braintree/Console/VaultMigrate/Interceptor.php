@@ -26,7 +26,7 @@ class Interceptor extends \PayPal\Braintree\Console\VaultMigrate implements \Mag
     /**
      * {@inheritdoc}
      */
-    public function remapCustomerData(array $customers) : array
+    public function remapCustomerData($customers) : array
     {
         $pluginInfo = $this->pluginList->getNext($this->subjectType, 'remapCustomerData');
         return $pluginInfo ? $this->___callPlugins('remapCustomerData', func_get_args(), $pluginInfo) : parent::remapCustomerData($customers);

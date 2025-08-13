@@ -8,10 +8,10 @@ class Interceptor extends \Magento\Framework\DB\Adapter\Pdo\Mysql implements \Ma
 {
     use \Magento\Framework\Interception\Interceptor;
 
-    public function __construct(\Magento\Framework\Stdlib\StringUtils $string, \Magento\Framework\Stdlib\DateTime $dateTime, \Magento\Framework\DB\LoggerInterface $logger, \Magento\Framework\DB\SelectFactory $selectFactory, array $config = [], ?\Magento\Framework\Serialize\SerializerInterface $serializer = null, ?\Magento\Framework\Setup\Declaration\Schema\Dto\Factories\Table $dtoFactoriesTable = null)
+    public function __construct(\Magento\Framework\Stdlib\StringUtils $string, \Magento\Framework\Stdlib\DateTime $dateTime, \Magento\Framework\DB\LoggerInterface $logger, \Magento\Framework\DB\SelectFactory $selectFactory, array $config = [], ?\Magento\Framework\Serialize\SerializerInterface $serializer = null)
     {
         $this->___init();
-        parent::__construct($string, $dateTime, $logger, $selectFactory, $config, $serializer, $dtoFactoriesTable);
+        parent::__construct($string, $dateTime, $logger, $selectFactory, $config, $serializer);
     }
 
     /**

@@ -1,1 +1,0 @@
-/var/www/magento/vendor/paypal/module-braintree-core/view/frontend/web/js/messages/mini-cart.js

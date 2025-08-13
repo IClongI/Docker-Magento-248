@@ -1,7 +1,7 @@
 FROM debian:trixie
 ARG MAGENTO_USER_ID
 ARG MAGENTO_USER_GROUP_ID
-ARG PHP_VER=8.4
+ARG PHP_VER=8.3
 
 # Base packages + UTF-8 locale
 RUN \
@@ -16,7 +16,7 @@ RUN \
     wget -O /etc/apt/trusted.gpg.d/php.gpg https://packages.sury.org/php/apt.gpg && \
 	sh -c 'echo "deb https://packages.sury.org/php/ $(lsb_release -sc) main" | tee /etc/apt/sources.list.d/php.list' && \
 	apt update && \
-	apt -y install php8.4
+	apt -y install php8.3
 
 
 # Npm & grunt
@@ -120,4 +120,4 @@ RUN \
 	# Required to allow fpm to run
 	mkdir -pv /run/php
 
-CMD [ "php-fpm8.4", "--fpm-config", "/etc/php/8.4/fpm/php-fpm.conf", "--nodaemonize", "--force-stderr" ]
+CMD [ "php-fpm8.3", "--fpm-config", "/etc/php/8.3/fpm/php-fpm.conf", "--nodaemonize", "--force-stderr" ]

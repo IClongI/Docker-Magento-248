@@ -9,7 +9,7 @@ pwd
 ls
 
 
-composer create-project --repository-url=https://repo.magento.com/ magento/project-community-edition=2.4.8-p1 .
+composer create-project --repository-url=https://repo.magento.com/ magento/project-community-edition=2.4.7-p7 .
 
 
 echo " Link Nginx host  "

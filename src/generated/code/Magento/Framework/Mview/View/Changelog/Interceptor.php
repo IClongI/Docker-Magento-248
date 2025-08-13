@@ -8,10 +8,10 @@ class Interceptor extends \Magento\Framework\Mview\View\Changelog implements \Ma
 {
     use \Magento\Framework\Interception\Interceptor;
 
-    public function __construct(\Magento\Framework\App\ResourceConnection $resource, \Magento\Framework\Mview\Config $mviewConfig, \Magento\Framework\Mview\View\AdditionalColumnsProcessor\ProcessorFactory $additionalColumnsProcessorFactory, ?\Magento\Framework\Setup\Declaration\Schema\Dto\Factories\Table $dtoFactoriesTable = null)
+    public function __construct(\Magento\Framework\App\ResourceConnection $resource, \Magento\Framework\Mview\Config $mviewConfig, \Magento\Framework\Mview\View\AdditionalColumnsProcessor\ProcessorFactory $additionalColumnsProcessorFactory)
     {
         $this->___init();
-        parent::__construct($resource, $mviewConfig, $additionalColumnsProcessorFactory, $dtoFactoriesTable);
+        parent::__construct($resource, $mviewConfig, $additionalColumnsProcessorFactory);
     }
 
     /**

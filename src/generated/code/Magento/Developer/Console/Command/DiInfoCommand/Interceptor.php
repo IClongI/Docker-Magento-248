@@ -8,10 +8,10 @@ class Interceptor extends \Magento\Developer\Console\Command\DiInfoCommand imple
 {
     use \Magento\Framework\Interception\Interceptor;
 
-    public function __construct(\Magento\Developer\Model\Di\Information $diInformation, \Magento\Framework\ObjectManagerInterface $objectManager, ?\Magento\Framework\App\AreaList $areaList = null)
+    public function __construct(\Magento\Developer\Model\Di\Information $diInformation)
     {
         $this->___init();
-        parent::__construct($diInformation, $objectManager, $areaList);
+        parent::__construct($diInformation);
     }
 
     /**

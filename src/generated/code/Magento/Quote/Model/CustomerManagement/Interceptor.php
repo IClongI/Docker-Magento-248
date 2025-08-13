@@ -8,10 +8,10 @@ class Interceptor extends \Magento\Quote\Model\CustomerManagement implements \Ma
 {
     use \Magento\Framework\Interception\Interceptor;
 
-    public function __construct(\Magento\Customer\Api\CustomerRepositoryInterface $customerRepository, \Magento\Customer\Api\AddressRepositoryInterface $customerAddressRepository, \Magento\Customer\Api\AccountManagementInterface $accountManagement, \Magento\Customer\Api\Data\AddressInterfaceFactory $customerAddressFactory, ?\Magento\Framework\Validator\Factory $validatorFactory = null, ?\Magento\Customer\Model\AddressFactory $addressFactory = null)
+    public function __construct(\Magento\Customer\Api\CustomerRepositoryInterface $customerRepository, \Magento\Customer\Api\AddressRepositoryInterface $customerAddressRepository, \Magento\Customer\Api\AccountManagementInterface $accountManagement, ?\Magento\Framework\Validator\Factory $validatorFactory = null, ?\Magento\Customer\Model\AddressFactory $addressFactory = null)
     {
         $this->___init();
-        parent::__construct($customerRepository, $customerAddressRepository, $accountManagement, $customerAddressFactory, $validatorFactory, $addressFactory);
+        parent::__construct($customerRepository, $customerAddressRepository, $accountManagement, $validatorFactory, $addressFactory);
     }
 
     /**

@@ -98,10 +98,10 @@ class Interceptor extends \Magento\Framework\Mview\View implements \Magento\Fram
     /**
      * {@inheritdoc}
      */
-    public function unsubscribe(bool $dropTable = true) : \Magento\Framework\Mview\ViewInterface
+    public function unsubscribe()
     {
         $pluginInfo = $this->pluginList->getNext($this->subjectType, 'unsubscribe');
-        return $pluginInfo ? $this->___callPlugins('unsubscribe', func_get_args(), $pluginInfo) : parent::unsubscribe($dropTable);
+        return $pluginInfo ? $this->___callPlugins('unsubscribe', func_get_args(), $pluginInfo) : parent::unsubscribe();
     }
 
     /**

@@ -152,12 +152,4 @@ class Proxy extends \Magento\Backend\Model\Auth implements \Magento\Framework\Ob
     {
         return $this->_getSubject()->isLoggedIn();
     }
-
-    /**
-     * {@inheritdoc}
-     */
-    public function throwException(?\Magento\Framework\Phrase $msg = null)
-    {
-        return $this->_getSubject()->throwException($msg);
-    }
 }

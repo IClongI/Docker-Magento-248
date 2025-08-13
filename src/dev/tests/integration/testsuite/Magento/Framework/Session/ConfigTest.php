@@ -1,7 +1,7 @@
 <?php
 /**
- * Copyright 2013 Adobe
- * All rights reserved.
+ * Copyright © Magento, Inc. All rights reserved.
+ * See COPYING.txt for license details.
  */
 declare(strict_types=1);
 // @codingStandardsIgnoreStart
@@ -127,7 +127,7 @@ namespace Magento\Framework\Session {
             $this->assertSame($value, $model->{$getter}());
         }
 
-        public static function optionsProvider()
+        public function optionsProvider()
         {
             return [
                 ['save_path', 'getSavePath', __DIR__],
@@ -351,14 +351,13 @@ namespace Magento\Framework\Session {
                 \Magento\Framework\Session\Config::class,
                 ['deploymentConfig' => $deploymentConfigMock]
             );
-            $expectedSavePath = $model->getOption('save_path') ? $expectedSavePath : null;
             $this->assertEquals($expectedSavePath, $model->getOption('save_path'));
             $this->assertEquals($expectedSaveHandler, $model->getOption('session.save_handler'));
             global $mockPHPFunctions;
             $mockPHPFunctions = false;
         }
 
-        public static function constructorDataProvider()
+        public function constructorDataProvider()
         {
             // preset value (null = not set), input value (null = not set), expected value
             $savePathGiven = 'explicit_save_path';
